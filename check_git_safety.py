@@ -69,10 +69,13 @@ def check_staged_files():
             print(f"\n📋 暂存区文件 ({len(staged_files)} 个):")
             
             dangerous_patterns = ['.env', '.log', 'config.json', 'data/', 'venv/']
+            # .env.example 是安全的，不包含真实密钥
+            safe_patterns = ['.env.example']
             has_sensitive = False
             
             for file in staged_files:
-                is_sensitive = any(pattern in file for pattern in dangerous_patterns)
+                is_safe = any(pattern in file for pattern in safe_patterns)
+                is_sensitive = any(pattern in file for pattern in dangerous_patterns) and not is_safe
                 if is_sensitive:
                     print(f"🚨 {file} - 敏感文件！")
                     has_sensitive = True
