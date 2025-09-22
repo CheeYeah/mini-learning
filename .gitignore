@@ -1,0 +1,137 @@
+# AI自动学习助手 - Git忽略文件
+
+# 环境配置文件（包含敏感信息）
+.env
+.env.local
+.env.production
+.env.staging
+*.env
+
+# Python相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+venv_system/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 日志文件
+logs/
+*.log
+*.log.*
+
+# 数据文件
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# 配置文件（可能包含敏感信息）
+config.json
+settings.json
+user_config.json
+
+# 浏览器相关
+playwright-report/
+test-results/
+.playwright/
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+*.temp
+
+# 缓存文件
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# macOS特定
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Windows特定
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# 备份文件
+*.bak
+*.backup
+*.old
+
+# 编译文件
+*.pyc
+*.pyo
+*.pyd
+
+# 测试覆盖率
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# 用户特定的运行时文件
+*.pid
+*.seed
+*.pid.lock
+
+# 错误报告
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 自定义忽略
+# 添加您不想提交的其他文件或目录
